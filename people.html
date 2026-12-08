@@ -49,7 +49,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-c8911a73a0f7ca0e786268cc2f2d7563.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0858694a95a949cdcc5667420889d0d1.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -78,28 +78,6 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 <script>
-
-  window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-people-leadership .list');
-    if (!listingTargetEl) {
-      // No listing discovered, do not attach.
-      return; 
-    }
-
-    const options = {
-      valueNames: ['listing-name','listing-group','listing-title','listing-affiliation','listing-link','listing-focus',{ data: ['index'] },{ data: ['categories'] }],
-      
-      searchColumns: ["listing-name","listing-group","listing-title","listing-affiliation","listing-link","listing-focus"],
-    };
-
-    window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-people-leadership'] = new List('listing-people-leadership', options);
-
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  });
-  
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
     const listingTargetEl = window.document.querySelector('#listing-people-faculty .list');
@@ -323,35 +301,8 @@ window.Quarto = {
 <p class="page-intro">
 MEP brings together UMD faculty, graduate students, and partners who study educational opportunity in Maryland.
 </p>
-<section id="leadership" class="level2 people-lead">
-<h2 class="anchored" data-anchor-id="leadership">Leadership</h2>
-<div id="listing-people-leadership" class="quarto-listing quarto-listing-container-custom">
-<ul class="people-grid">
-<li class="person">
-<div class="avatar" aria-hidden="true">
-DB
-</div>
-<div>
-<h3 class="anchored">
-<a href="https://education.umd.edu/directory/david-blazar">David Blazar</a>
-</h3>
-<div class="p-title">
-Faculty Director
-</div>
-<div class="p-aff">
-Malen Professor for Urban Education Policy, UMD College of Education
-</div>
-<div class="p-focus">
-Teacher effectiveness, instructional resources, and educator diversity
-</div>
-</div>
-</li>
-</ul>
-<div class="listing-no-matching d-none">No matching items</div>
-</div>
-</section>
-<section id="faculty-affiliates" class="level2">
-<h2 class="anchored" data-anchor-id="faculty-affiliates">Faculty Affiliates</h2>
+<section id="faculty" class="level2">
+<h2 class="anchored" data-anchor-id="faculty">Faculty</h2>
 <div id="listing-people-faculty" class="quarto-listing quarto-listing-container-custom">
 <ul class="people-grid">
 <li class="person">
@@ -369,17 +320,17 @@ Assistant Professor of Teacher Education and Professional Development
 </li>
 <li class="person">
 <div class="avatar" aria-hidden="true">
-KB
+DB
 </div>
 <div>
 <h3 class="anchored">
-<a href="https://annescollege.fsu.edu/faculty-staff/dr-kayla-bill">Kayla Bill</a>
+<a href="https://education.umd.edu/directory/david-blazar">David Blazar</a>
 </h3>
 <div class="p-title">
-Assistant Professor of Educational Leadership and Policy Studies
+Malen Professor for Urban Education Policy
 </div>
 <div class="p-aff">
-Florida State University
+Faculty Director
 </div>
 </div>
 </li>
@@ -418,7 +369,7 @@ CG
 <a href="https://education.umd.edu/directory/claudia-galindo">Claudia Galindo</a>
 </h3>
 <div class="p-title">
-Associate Professor of Education Policy
+Professor of Education Policy
 </div>
 </div>
 </li>
@@ -487,19 +438,6 @@ Clinical Professor of Human Development; Executive Director, Center for Early Ch
 </div>
 </div>
 </li>
-<li class="person">
-<div class="avatar" aria-hidden="true">
-MT
-</div>
-<div>
-<h3 class="anchored">
-<a href="https://education.umd.edu/directory/marvin-titus">Marvin Titus</a>
-</h3>
-<div class="p-title">
-Retired Associate Professor of Higher Education
-</div>
-</div>
-</li>
 </ul>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
@@ -527,7 +465,7 @@ DB
 </div>
 <div>
 <h3 class="anchored">
-Ditra Backup
+<a href="https://education.umd.edu/student-directory/ditra-backup">Ditra Backup</a>
 </h3>
 <div class="p-title">
 Education Policy and Leadership
@@ -540,7 +478,7 @@ NC
 </div>
 <div>
 <h3 class="anchored">
-Nandi Carson
+<a href="https://education.umd.edu/student-directory/nandi-carson">Nandi Carson</a>
 </h3>
 <div class="p-title">
 Education Policy and Leadership
@@ -570,19 +508,6 @@ SC
 </h3>
 <div class="p-title">
 Education Policy and Leadership
-</div>
-</div>
-</li>
-<li class="person">
-<div class="avatar" aria-hidden="true">
-CC
-</div>
-<div>
-<h3 class="anchored">
-Cameron Conrad
-</h3>
-<div class="p-title">
-Economics
 </div>
 </div>
 </li>
@@ -653,24 +578,11 @@ Urban Education
 </li>
 <li class="person">
 <div class="avatar" aria-hidden="true">
-TM
-</div>
-<div>
-<h3 class="anchored">
-<a href="https://education.umd.edu/student-directory/tifanee-mccaskill">Tifanee McCaskill</a>
-</h3>
-<div class="p-title">
-Urban Education
-</div>
-</div>
-</li>
-<li class="person">
-<div class="avatar" aria-hidden="true">
 SM
 </div>
 <div>
 <h3 class="anchored">
-Sarah Montana
+<a href="https://edsi.umd.edu/directory/sarah-montana">Sarah Montana</a>
 </h3>
 <div class="p-title">
 Education Policy
@@ -683,7 +595,7 @@ RP
 </div>
 <div>
 <h3 class="anchored">
-Rolonda Payne
+<a href="https://education.umd.edu/student-directory/rolonda-payne">Rolonda Payne</a>
 </h3>
 <div class="p-title">
 Urban Education
@@ -731,24 +643,11 @@ Education Policy and Leadership
 </li>
 <li class="person">
 <div class="avatar" aria-hidden="true">
-YY
-</div>
-<div>
-<h3 class="anchored">
-<a href="https://www.econ.umd.edu/gradprofile/yaow/yu-hung">Yu Hung Yaow</a>
-</h3>
-<div class="p-title">
-Economics
-</div>
-</div>
-</li>
-<li class="person">
-<div class="avatar" aria-hidden="true">
 JY
 </div>
 <div>
 <h3 class="anchored">
-Jiseung Yoo
+<a href="https://edsi.umd.edu/directory/jiseung-yoo">Jiseung Yoo</a>
 </h3>
 <div class="p-title">
 Education Policy and Leadership
@@ -778,17 +677,49 @@ Education Policy and Leadership
 <ul class="people-grid">
 <li class="person">
 <div class="avatar" aria-hidden="true">
+KB
+</div>
+<div>
+<h3 class="anchored">
+<a href="https://annescollege.fsu.edu/faculty-staff/dr-kayla-bill">Kayla Bill</a>
+</h3>
+<div class="p-title">
+Assistant Professor of Educational Leadership and Policy Studies
+</div>
+<div class="p-aff">
+Florida State University; former MEP postdoctoral associate, UMD College of Education
+</div>
+</div>
+</li>
+<li class="person">
+<div class="avatar" aria-hidden="true">
 FL
 </div>
 <div>
 <h3 class="anchored">
-Francisco Lagos
+<a href="https://blogs.iadb.org/igualdad/en/author/franciscolagos">Francisco Lagos</a>
 </h3>
 <div class="p-title">
-Inter-American Development Bank
+Senior Specialist, Gender and Diversity Division
 </div>
 <div class="p-aff">
-Former MEP postdoctoral associate, UMD College of Education
+Inter-American Development Bank; former MEP postdoctoral associate, UMD College of Education
+</div>
+</div>
+</li>
+<li class="person">
+<div class="avatar" aria-hidden="true">
+TM
+</div>
+<div>
+<h3 class="anchored">
+Tifanee McCaskill
+</h3>
+<div class="p-title">
+Baltimore City Community College
+</div>
+<div class="p-aff">
+Former MEP research assistant; Ph.D., Urban Education, UMD College of Education
 </div>
 </div>
 </li>
@@ -808,6 +739,22 @@ University of Memphis; former postdoctoral research fellow, UMD College of Educa
 </div>
 </div>
 </li>
+<li class="person">
+<div class="avatar" aria-hidden="true">
+YY
+</div>
+<div>
+<h3 class="anchored">
+<a href="https://www.bates.edu/economics/faculty-profile/yu-hung-yaow/">Yu Hung Yaow</a>
+</h3>
+<div class="p-title">
+Visiting Assistant Professor of Economics
+</div>
+<div class="p-aff">
+Bates College
+</div>
+</div>
+</li>
 </ul>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
@@ -822,7 +769,7 @@ University of Memphis; former postdoctoral research fellow, UMD College of Educa
 </div>
 <div class="sc-right">
 <p class="sc-about">The University of Maryland College of Education’s Maryland Equity Project (MEP) seeks to improve public education through research that supports an informed public policy debate about the quality and distribution of educational opportunities in Maryland and nationally.</p>
-<p class="sc-contact"><a href="mailto:mdequity@umd.edu">mdequity@umd.edu</a> · 301.405.3324<br>2311 Benjamin Building, 3942 Campus Dr., College Park, MD 20742</p>
+<p class="sc-contact"><a href="https://marylandequityproject.org">marylandequityproject.org</a> · <a href="mailto:mdequity@umd.edu">mdequity@umd.edu</a> · 301.405.3324<br>2311 Benjamin Building, 3942 Campus Dr., College Park, MD 20742</p>
 </div>
 </section>
 </section>
