@@ -1,14 +1,6 @@
 [
   {
-    "listing": "/people.html",
-    "items": []
-  },
-  {
-    "listing": "/index.html",
-    "items": []
-  },
-  {
-    "listing": "/educators.html",
+    "listing": "/research.html",
     "items": []
   },
   {
@@ -16,7 +8,15 @@
     "items": []
   },
   {
-    "listing": "/research.html",
+    "listing": "/educators.html",
+    "items": []
+  },
+  {
+    "listing": "/index.html",
+    "items": []
+  },
+  {
+    "listing": "/people.html",
     "items": []
   }
 ]
